@@ -1,0 +1,23 @@
+{
+  "name": "parallel-works-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Parallel Works ACTIVATE API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "parallel-works",
+    "activate",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "axios": "^1.13.2"
+  }
+}

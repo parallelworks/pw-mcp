@@ -1,0 +1,46 @@
+# Claude Desktop MCP Configuration Example
+# Add this to your claude_desktop_config.json file
+
+{
+  "mcpServers": {
+    "parallel-works": {
+      "command": "node",
+      "args": [
+        "/home/Matthew.Shaxted/pw/parallel-works-mcp/src/index.js"
+      ],
+      "env": {
+        "PARALLEL_WORKS_API_KEY": "your-api-key-here",
+        "PARALLEL_WORKS_API_URL": "https://activate.parallel.works"
+      }
+    }
+  }
+}
+
+# Alternative: Using Bearer Token instead of API Key
+# {
+#   "mcpServers": {
+#     "parallel-works": {
+#       "command": "node",
+#       "args": [
+#         "/home/Matthew.Shaxted/pw/parallel-works-mcp/src/index.js"
+#       ],
+#       "env": {
+#         "PARALLEL_WORKS_TOKEN": "your-jwt-token-here",
+#         "PARALLEL_WORKS_API_URL": "https://activate.parallel.works"
+#       }
+#     }
+#   }
+# }
+
+# Alternative: Using bash with environment variables
+# {
+#   "mcpServers": {
+#     "parallel-works": {
+#       "command": "bash",
+#       "args": [
+#         "-c",
+#         "cd /home/Matthew.Shaxted/pw/parallel-works-mcp && source .env && npm start"
+#       ]
+#     }
+#   }
+# }
