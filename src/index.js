@@ -680,6 +680,9 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
 // Start the server
 async function main() {
   console.error('Parallel Works MCP Server starting...');
+  console.error('API_BASE:', API_BASE);
+  console.error('API_KEY:', API_KEY ? `${API_KEY.substring(0, 10)}...` : 'NOT SET');
+  console.error('BEARER_TOKEN:', BEARER_TOKEN ? 'SET' : 'NOT SET');
 
   if (!API_KEY && !BEARER_TOKEN) {
     console.error('Warning: No API credentials provided. Set PARALLEL_WORKS_API_KEY or PARALLEL_WORKS_TOKEN environment variable.');
